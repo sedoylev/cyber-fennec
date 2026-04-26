@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <!-- Критично для мобильных: отключает зум, скролл и выделение текста -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Кибер-Фенёк</title>
+    <style>
+        body {
+            margin: 0; padding: 0; background: #0d0d0d; touch-action: none;
+            overflow: hidden; display: flex; justify-content: center; align-items: center; height: 100vh;
+        }
+        canvas {
+            display: block; touch-action: none; /* Отключает жесты браузера на канвасе */
+        }
+    </style>
+</head>
+<body>
+    <!-- Подключаем Phaser 3 через CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+    <!-- Наш игровой код -->
+    <script src="game.js"></script>
+</body>
+</html>
